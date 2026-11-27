@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Rafaela Uto">
+  <rect width="64" height="64" rx="14" fill="#0D0B22"/>
+  <path d="M10 38 H28" stroke="#959EC9" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 6" fill="none"/>
+  <path d="M33 38 C 40 35, 47 40, 54 34" stroke="#FF4D73" stroke-width="6" stroke-linecap="round" fill="none"/>
+</svg>
