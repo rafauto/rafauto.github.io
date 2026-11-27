@@ -153,7 +153,25 @@ const EN = {
   "orgs.title": "Institutions I've worked with",
   "nav.back": "Back to home",
   "hero.cv": "Download CV (Portuguese)",
-  "edu.lattes": "See my Lattes CV (Brazil's national research CV)"
+  "edu.lattes": "See my Lattes CV (Brazil's national research CV)",
+  "more.title": "More projects with a live demo and open code",
+  "more.lead": "Tools I built for problems I see every day in product, data and agile work. They all run without sign-up, on fictional or public data.",
+  "more.po.tag": "Generative AI for POs",
+  "more.po.desc": "Claude skills and an MCP server to write user stories, refine the backlog, prioritize with RICE and draft release notes. Rules and math live in tested code, not in the prompt.",
+  "more.po.res": "10 out of 10 drafts passed the quality checker, with an average score of 98/100, and 58 automated tests.",
+  "more.po.alt": "PO Skills Kit demo: a fictional backlog ranked with RICE, with a table and a score chart",
+  "more.ai.tag": "Generative AI and data",
+  "more.ai.desc": "Monthly executive report for an e-commerce business: Python computes KPIs and alerts, and an LLM writes the analysis without citing numbers that aren't in the data.",
+  "more.ai.res": "A routine of about 5 hours drops to about 10 minutes, including human review, in the demo with public Olist data.",
+  "more.ai.alt": "Automatically generated executive report, with the month's KPI table compared with the previous month",
+  "more.flow.tag": "Agile and data",
+  "more.flow.desc": "Reads a Jira or Azure DevOps card export and computes lead time, cycle time, throughput, WIP and flow efficiency, with every definition documented.",
+  "more.flow.res": "Answers \"when will it be done?\" with percentiles from the team's own data instead of estimates.",
+  "more.flow.alt": "Flow metrics dashboard with KPI cards and a weekly throughput chart",
+  "more.ue.tag": "Product and finance",
+  "more.ue.desc": "From an online store's orders and catalog, it computes average order value, margin per product, CAC, LTV/CAC and break-even, with what-if scenarios.",
+  "more.ue.res": "For the fictional store, it shows price is the strongest lever: +5% turns the month from −R$ 1,201 to +R$ 4,097.",
+  "more.ue.alt": "Unit economics calculator with average order value, margin and CAC indicators"
 };
 
 const ES = {
@@ -308,7 +326,25 @@ const ES = {
   "orgs.title": "Instituciones con las que he colaborado",
   "nav.back": "Volver al inicio",
   "hero.cv": "Descargar CV (en portugués)",
-  "edu.lattes": "Ver mi Currículum Lattes (registro nacional de investigadores de Brasil)"
+  "edu.lattes": "Ver mi Currículum Lattes (registro nacional de investigadores de Brasil)",
+  "more.title": "Más proyectos con demo y código abierto",
+  "more.lead": "Herramientas que construí para problemas que veo a diario en producto, datos y agilidad. Todas funcionan sin registro, con datos ficticios o públicos.",
+  "more.po.tag": "IA generativa para POs",
+  "more.po.desc": "Skills de Claude y un servidor MCP para escribir user stories, refinar el backlog, priorizar con RICE y redactar release notes. Las reglas y los cálculos están en código probado, no en el prompt.",
+  "more.po.res": "10 de 10 borradores aprobados por el verificador de calidad, con una nota media de 98/100, y 58 pruebas automatizadas.",
+  "more.po.alt": "Demo de PO Skills Kit: backlog ficticio priorizado con RICE, con tabla y gráfico de puntuación",
+  "more.ai.tag": "IA generativa y datos",
+  "more.ai.desc": "Informe ejecutivo mensual de un e-commerce: Python calcula indicadores y alertas, y un LLM redacta el análisis sin citar números que no estén en los datos.",
+  "more.ai.res": "Una rutina de unas 5 horas baja a unos 10 minutos, con revisión humana, en la demo con datos públicos de Olist.",
+  "more.ai.alt": "Informe ejecutivo generado automáticamente, con la tabla de indicadores del mes comparada con el mes anterior",
+  "more.flow.tag": "Agilidad y datos",
+  "more.flow.desc": "Lee la exportación de tarjetas de Jira o Azure DevOps y calcula lead time, cycle time, throughput, WIP y eficiencia de flujo, con cada definición documentada.",
+  "more.flow.res": "Responde \"¿cuándo estará listo?\" con percentiles de los datos del equipo, en lugar de estimaciones.",
+  "more.flow.alt": "Panel de métricas de flujo con tarjetas de indicadores y gráfico de throughput semanal",
+  "more.ue.tag": "Producto y finanzas",
+  "more.ue.desc": "A partir de los pedidos y el catálogo de una tienda en línea, calcula ticket medio, margen por producto, CAC, LTV/CAC y punto de equilibrio, con simulación de escenarios.",
+  "more.ue.res": "En la tienda ficticia, muestra que el precio es la palanca más fuerte: +5% lleva el mes de −R$ 1.201 a +R$ 4.097.",
+  "more.ue.alt": "Calculadora de unit economics con indicadores de ticket medio, margen y CAC"
 };
 
 
@@ -464,7 +500,25 @@ const JA = {
   "orgs.title": "これまでに関わった機関",
   "nav.back": "トップページへ戻る",
   "hero.cv": "履歴書をダウンロード（ポルトガル語）",
-  "edu.lattes": "Lattes 履歴書を見る（ブラジルの研究者データベース）"
+  "edu.lattes": "Lattes 履歴書を見る（ブラジルの研究者データベース）",
+  "more.title": "デモとコードを公開しているその他のプロジェクト",
+  "more.lead": "プロダクト、データ、アジャイルの現場で日々目にする課題のために作ったツールです。いずれも登録不要で、架空または公開データで動きます。",
+  "more.po.tag": "PO のための生成AI",
+  "more.po.desc": "ユーザーストーリーの作成、バックログの整理、RICE による優先順位付け、リリースノートの作成を支援する Claude のスキルと MCP サーバー。ルールと計算はプロンプトではなく、テスト済みのコードで処理します。",
+  "more.po.res": "品質チェックで下書き 10 件中 10 件が合格（平均 98/100）、自動テスト 58 件。",
+  "more.po.alt": "PO Skills Kit のデモ：RICE で優先順位付けした架空のバックログ（表とスコアのグラフ）",
+  "more.ai.tag": "生成AIとデータ",
+  "more.ai.desc": "EC 事業の月次経営レポート。Python が指標とアラートを計算し、LLM がデータにない数字を使わずに分析文を書きます。",
+  "more.ai.res": "Olist の公開データを使ったデモで、約5時間かかっていた作業が人のレビューを含めて約10分に。",
+  "more.ai.alt": "自動生成された経営レポート（当月と前月の指標比較表）",
+  "more.flow.tag": "アジャイルとデータ",
+  "more.flow.desc": "Jira や Azure DevOps のカードのエクスポートから、リードタイム、サイクルタイム、スループット、WIP、フロー効率を計算します。定義はすべて文書化しています。",
+  "more.flow.res": "「いつ終わる？」という問いに、見積もりではなくチームの実データのパーセンタイルで答えます。",
+  "more.flow.alt": "指標カードと週次スループットのグラフを表示したフローメトリクスのダッシュボード",
+  "more.ue.tag": "プロダクトと財務",
+  "more.ue.desc": "オンラインストアの注文と商品カタログから、平均注文額、商品別の利益率、CAC、LTV/CAC、損益分岐点を計算し、シナリオをシミュレーションできます。",
+  "more.ue.res": "架空のストアでは価格が最も効くレバーで、+5% で月次収支が −R$ 1,201 から +R$ 4,097 に改善します。",
+  "more.ue.alt": "平均注文額、利益率、CAC を表示するユニットエコノミクス計算ツール"
 };
 
 const DICTS = { en: EN, es: ES, ja: JA };

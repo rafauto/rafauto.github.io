@@ -587,3 +587,11 @@ html:lang(ja) p, html:lang(ja) dd, html:lang(ja) li, html:lang(ja) h3, html:lang
 .lattes { margin: 14px 0 6px; font-weight: 700; }
 .lattes a { color: var(--violet); }
 .lattes a::after { content: " ↗"; }
+
+/* More projects (cards on the all-projects page) */
+.mini-grid { margin: 18px 0 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 720px) { .mini-grid { grid-template-columns: 1fr; } }
+.mini .talk-img { height: auto; aspect-ratio: 16 / 9; object-position: top left; }
+.mini-result { margin: 8px 0 10px; font-weight: 700; color: var(--crimson-ink); font-size: 1rem; line-height: 1.4; }
+.mini .chips { margin-bottom: 4px; }
+.mini-links { gap: 16px; justify-content: flex-start; }
